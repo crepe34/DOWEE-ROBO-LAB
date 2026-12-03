@@ -1,0 +1,41 @@
+name: Feedback
+description: Tell us what works, what doesn't, and what you'd like in DOWEE. (The 💬 button in DOWEE fills this in for you.)
+title: "[Feedback] "
+labels: ["feedback", "beta"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for trying the DOWEE beta! Short is fine. Please don't include students' full names or other personal details.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it about?
+      options:
+        - Something doesn't work
+        - An idea
+        - A lesson or playground
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Your message
+      description: What happened, and what did you expect? Which playground or lesson?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Version and setup
+      description: Filled in by DOWEE (version, playground, lesson, browser). Add anything else that helps, e.g. how many students.
+      render: text
+  - type: dropdown
+    id: role
+    attributes:
+      label: You are a…
+      options:
+        - Teacher
+        - Student
+        - Parent
+        - Other

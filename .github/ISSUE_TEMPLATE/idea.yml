@@ -1,0 +1,17 @@
+name: Idea or lesson request
+description: A new lesson, playground, robot part or classroom feature.
+title: "[Idea] "
+labels: ["idea", "beta"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Your idea
+      description: What would you like, and how would you use it in class?
+    validations:
+      required: true
+  - type: input
+    id: who
+    attributes:
+      label: Your students
+      description: Age and experience, e.g. 12-14, first time with Arduino.
