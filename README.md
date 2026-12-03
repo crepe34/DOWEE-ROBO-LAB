@@ -1,10 +1,10 @@
 # DOWEE ROBO LAB
 
-**DOWEE: your virtual Arduino robot.** A robotics lab for the classroom. Students program **Dowee**, a real Arduino robot, with drag-and-drop **blocks** or real **Arduino code**, and watch it drive on screen: following a line, racing, or pushing an opponent out of a sumo ring. The same code runs on the real robot.
+**DOWEE: your virtual Arduino robot.** A robotics lab for the classroom. Students program **Dowee**, a real Arduino robot, with drag-and-drop **blocks** or real **Arduino code**, and watch it drive on screen: following a line, racing, or pushing an opponent out of a sumo ring. 
 
 ![DOWEE: a virtual Arduino robot lab for your class. Students code a line-following robot with blocks or Arduino C.](https://raw.githubusercontent.com/crepe34/DOWEE-ROBO-LAB/main/docs/images/banner.png)
 
-- **For ages 9 to 20.** Younger students start with blocks; older ones write code.
+- **For ages 9 to 15.** Younger students start with blocks; older ones write code.
 - **No robots needed.** Every student gets their own robot on screen, so the whole class can practise at once.
 - **No internet or accounts.** Your laptop hosts the class over the school Wi-Fi. Students only need a browser.
 
