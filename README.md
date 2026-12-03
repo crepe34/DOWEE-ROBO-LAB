@@ -2,6 +2,8 @@
 
 **DOWEE: your virtual Arduino robot.** A robotics lab for the classroom. Students program **Dowee**, a real Arduino robot, with drag-and-drop **blocks** or real **Arduino code**, and watch it drive on screen: following a line, racing, or pushing an opponent out of a sumo ring. The same code runs on the real robot.
 
+![DOWEE: a virtual Arduino robot lab for your class. Students code a line-following robot with blocks or Arduino C.](https://raw.githubusercontent.com/crepe34/DOWEE-ROBO-LAB/main/docs/images/banner.png)
+
 - **For ages 9 to 20.** Younger students start with blocks; older ones write code.
 - **No robots needed.** Every student gets their own robot on screen, so the whole class can practise at once.
 - **No internet or accounts.** Your laptop hosts the class over the school Wi-Fi. Students only need a browser.
@@ -28,15 +30,24 @@ The desktop app is coming. Until then, you can run the classroom with [Node.js](
 
 ## What students do
 
+![A student's PID line follower driving the Snake track, with its Arduino code beside it](https://raw.githubusercontent.com/crepe34/DOWEE-ROBO-LAB/main/docs/images/line-follower.jpg)
+
 - **Meet Dowee:** a picture of the robot and its parts (motors, line sensors, ultrasonic "eyes", Bluetooth).
 - **Lessons:** each one goes *Predict → Run → Investigate → Modify → Make*. Students guess what will happen before they run anything.
 - **The line follower course:** nine steps in which every student builds their own line-following robot program, from making the wheels turn to a fast, smooth racer that uses PID control.
   - Each step adds one new idea to the student's own program.
   - **Catch up** helps anyone who falls behind.
 - **Missions and stars, hints when stuck, and fix-the-bug challenges.**
+
+![Blocks mode: a course step with its lesson, the blocks, and the real Arduino code they make](https://raw.githubusercontent.com/crepe34/DOWEE-ROBO-LAB/main/docs/images/blocks.jpg)
+
+*In Blocks mode, the real Arduino code is shown under the blocks.*
+
 - **Real-robot behaviour:** motors need a push to start, batteries run down, and sensors aren't perfect. A "Competition day" world makes every robot a little different, just like real ones.
 
 ## What you can do as the teacher
+
+![The teacher dashboard: a live class with each student's step, status and progress, and a raised hand](https://raw.githubusercontent.com/crepe34/DOWEE-ROBO-LAB/main/docs/images/teacher-dashboard.jpg)
 
 - **See everyone live:** who's online, what they're working on, raised hands, and whose program crashed.
 - **Plan the lesson:** pick lessons, or load the ready-made **line follower seminar** (a half-day plan with discussion questions). Lock the whole class to one activity when you're presenting.
