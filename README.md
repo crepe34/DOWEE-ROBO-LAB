@@ -1,6 +1,6 @@
 # DOWEE ROBO LAB
 
-**DOWEE: your virtual Arduino robot.** A robotics lab for the classroom. Students program **Dowee**, a real Arduino robot, with drag-and-drop **blocks** or real **Arduino code**, and watch it drive on screen: following a line, racing, or pushing an opponent out of a sumo ring. 
+**DOWEE: your virtual Arduino robot.** A robotics lab for the classroom. Students program **Dowee**, a virtual Arduino robot, using drag-and-drop **blocks** or **Arduino code**, and watch it drive on screen: following a line, racing, or pushing an opponent out of a sumo ring. 
 
 ![DOWEE: a virtual Arduino robot lab for your class. Students code a line-following robot with blocks or Arduino C.](https://raw.githubusercontent.com/crepe34/DOWEE-ROBO-LAB/main/docs/images/banner.png)
 
